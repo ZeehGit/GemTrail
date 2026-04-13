@@ -1,0 +1,7 @@
+[
+  { "id": "all", "name": "All", "icon": "explore" },
+  { "id": "nature", "name": "Nature", "icon": "park" },
+  { "id": "adventure", "name": "Adventure", "icon": "hiking" },
+  { "id": "culture", "name": "Culture", "icon": "museum" },
+  { "id": "wildlife", "name": "Wildlife", "icon": "pets" }
+]
